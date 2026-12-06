@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana ticker audit</title>
+<link rel="stylesheet" href="style.css"><script defer src="sample.js"></script><script defer src="app.js"></script>
+</head><body>
+<header><div class="wrap mast"><div class="brand"><span class="mark" aria-hidden="true">≋</span> Solana ticker audit</div>
+<a href="https://github.com/xevansmithx-del/solana-ticker-join-audit">Published audit ↗</a></div></header>
+<main class="wrap">
+<h1>Which token did the ticker find?</h1>
+<p class="intro">Compare the token traded in a Solana pool with the result of looking up its ticker in CoinGecko’s token list.</p>
+<section class="sample" aria-label="Sample controls"><div><strong id="sample-title">December 6 sample</strong><span id="counts"></span></div>
+<div class="actions"><button id="restore" hidden>Restore saved sample</button><button id="refresh">Check current pools</button></div></section>
+<p id="status" role="status"></p>
+<div class="chooser"><div><label for="asset">Inspect a pool token</label><select id="asset"></select></div><div class="verdict" id="verdict"></div></div>
+<p class="finding" id="finding"></p>
+<section class="pair" aria-label="Token identity comparison">
+<article><h2>Token in the pool</h2><p class="assetname" id="pool-name"></p><p class="symbol" id="pool-symbol"></p><code id="pool-mint"></code><p class="note" id="pool-note"></p></article>
+<article id="match-card"><h2>Lookup by ticker</h2><div id="candidates"></div></article></section>
+<p class="exact" id="exact"></p>
+<section class="summary"><h2>Across this sample</h2><div id="totals"></div></section>
+<details><summary>Sources and verification</summary><p>GeckoTerminal links each side of a pool to a token’s mint address. The audit compares that address, character for character, with the distinct CoinGecko mints sharing the pool ticker. Ticker comparison ignores case. The counts cover distinct mints on one ranked page of trending pools.</p>
+<p>Data provided by <a href="https://www.coingecko.com/">CoinGecko</a>. On-chain data provided by <a href="https://www.geckoterminal.com/">GeckoTerminal</a>. <a href="https://tokens.coingecko.com/solana/all.json">Token list</a> · <a href="https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token%2Cquote_token&amp;page=1">Pool feed</a>.</p>
+<p>Input SHA-256 digests</p><dl><dt>Token list</dt><dd><code id="list-hash"></code></dd><dt>Pool feed</dt><dd><code id="pool-hash"></code></dd></dl></details>
+<footer>Data provided by <a href="https://www.coingecko.com/">CoinGecko</a> · On-chain data provided by <a href="https://www.geckoterminal.com/">GeckoTerminal</a></footer>
+<noscript>This interactive demo needs JavaScript. <a href="https://github.com/xevansmithx-del/solana-ticker-join-audit">Open the saved results and screenshots.</a></noscript>
+</main></body></html>
