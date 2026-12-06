@@ -1,0 +1,262 @@
+{
+  "list_timestamp": "2026-12-06T10:09:03.339+00:00",
+  "list_rows": 6984,
+  "list_distinct_mints": 6984,
+  "list_shared_tickers": 597,
+  "pools": 20,
+  "sample_mints": 22,
+  "ticker_join": {
+    "wrong": 2,
+    "ambiguous": 7,
+    "absent": 7,
+    "exact": 6
+  },
+  "rows": [
+    {
+      "ticker": "SOL",
+      "pool_mint": "So11111111111111111111111111111111111111112",
+      "pool_count": 16,
+      "list_tickers_by_mint": [
+        "WSOL"
+      ],
+      "candidate_mints_by_ticker": [
+        "jk1T35eWK41MBMM8AWoYVaNbjHEEQzMDetTsfnqpump"
+      ],
+      "result": "wrong"
+    },
+    {
+      "ticker": "TEST",
+      "pool_mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [
+        "A5nvoNHLmJ4ydL5KroxphCX4umFwcn8VWb4kXm7L6sXn"
+      ],
+      "result": "wrong"
+    },
+    {
+      "ticker": "CLAUDIA",
+      "pool_mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "CLAUDIA"
+      ],
+      "candidate_mints_by_ticker": [
+        "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+        "H7TuvDxEKygh27zGfGcjKG8JGWgrbyKpPtvJEpGosfas"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "Jesus",
+      "pool_mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [
+        "2c8TQe4TUf2doRXd3yQ1XEn7zhT1vWw1y41SXz6G4j7S",
+        "FQddEUoqKPnAsc4UTkAdAUV3LnCXoZEJMazguC1N11kC"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "QI",
+      "pool_mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "QI"
+      ],
+      "candidate_mints_by_ticker": [
+        "6D1hQ22C7oCUKKVuy91i8HTHnzSjsHCuNAcH9WH2pump",
+        "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "SI",
+      "pool_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "SI"
+      ],
+      "candidate_mints_by_ticker": [
+        "3VPoXaRcXxju8qgkVRN87UuXZxbdBD7zyaXPDqqmpump",
+        "82ezhRLKdKwkSC9jkM3js1yf93VbmvLXNMPkBmompump",
+        "9aqmJjCnnMQv42TXLk921ceUkN35nea2QP969n1caqjj",
+        "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+        "Fxgdfsy1Z5Mvh53o69s2Ev6TGxtAJ1RQ5RJ5moCpKmQZ"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "STONK",
+      "pool_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "pool_count": 2,
+      "list_tickers_by_mint": [
+        "STONK"
+      ],
+      "candidate_mints_by_ticker": [
+        "5NpqLcNaKSHMvmdo23pukuRAhKrQzqqBuXvrSt2yjsMZ",
+        "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "USDC",
+      "pool_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "pool_count": 2,
+      "list_tickers_by_mint": [
+        "USDC"
+      ],
+      "candidate_mints_by_ticker": [
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "F3UfckxLPtCmFQZ8WDkDsYiwDHFzpdFrC1sfNkEofJH1"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "WBTC",
+      "pool_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "WBTC"
+      ],
+      "candidate_mints_by_ticker": [
+        "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ"
+      ],
+      "result": "ambiguous"
+    },
+    {
+      "ticker": "Blep",
+      "pool_mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "Blip",
+      "pool_mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "FEPE",
+      "pool_mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "MEMESTONK",
+      "pool_mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "P=NIS",
+      "pool_mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "Pinu",
+      "pool_mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "qrBTC",
+      "pool_mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [],
+      "candidate_mints_by_ticker": [],
+      "result": "absent"
+    },
+    {
+      "ticker": "HKR",
+      "pool_mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "HKR"
+      ],
+      "candidate_mints_by_ticker": [
+        "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump"
+      ],
+      "result": "exact"
+    },
+    {
+      "ticker": "mihao",
+      "pool_mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "MIHAO"
+      ],
+      "candidate_mints_by_ticker": [
+        "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump"
+      ],
+      "result": "exact"
+    },
+    {
+      "ticker": "NVDAx",
+      "pool_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "NVDAX"
+      ],
+      "candidate_mints_by_ticker": [
+        "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+      ],
+      "result": "exact"
+    },
+    {
+      "ticker": "QST",
+      "pool_mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "QST"
+      ],
+      "candidate_mints_by_ticker": [
+        "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump"
+      ],
+      "result": "exact"
+    },
+    {
+      "ticker": "STRK",
+      "pool_mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+      "pool_count": 2,
+      "list_tickers_by_mint": [
+        "STRK"
+      ],
+      "candidate_mints_by_ticker": [
+        "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz"
+      ],
+      "result": "exact"
+    },
+    {
+      "ticker": "ZEC",
+      "pool_mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "pool_count": 1,
+      "list_tickers_by_mint": [
+        "ZEC"
+      ],
+      "candidate_mints_by_ticker": [
+        "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"
+      ],
+      "result": "exact"
+    }
+  ],
+  "input_sha256": {
+    "list": "8a16baeec27d69eb4ec520978e607430f484ab6018fb894325c56cf868b3b2a9",
+    "trending": "8714cc7fc0262fa59c9817f9e3a921ca9fb4ed99c37cecbec70d45103047572a"
+  }
+}
